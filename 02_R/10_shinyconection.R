@@ -4,7 +4,7 @@
 
 rsconnect::setAccountInfo(name='kqz8vy-tablero-vivo',
                           token='A9869D9132487F48161FF157DDE9869A',
-                          secret='<SECRET>')
+                          secret='O/pem/Q2e7Ov9+/zPg0onPmkDMQC2DCFjoftE+Ll')
 
 
 rsconnect::deployApp(
