@@ -1,0 +1,9 @@
+Input - Carga de datos
+Libraries - Librerias y versiones
+Wrangling - manejo de data
+Clean data - Limpieza de datos
+Select - Selección de variables
+EDA - Estadisticos básicos
+Visuals - Visualizaciones
+Output - Data limpia y organizada
+Delete - Borrar archivos (explicar por qué)
